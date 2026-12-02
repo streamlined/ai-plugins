@@ -38,8 +38,15 @@ Add a custom connector with the URL above, then sign in when the assistant asks.
 |---|---|
 | `month-end-ar-review` | Aging, collection rate, the largest overdue customers, and draft reminders for you to send. |
 | `who-changed-this` | Who changed an invoice, customer, or payment, and when, from the audit log. |
+| `apply-a-remittance` | Matches a payment to invoices and applies it, with 15 minutes to undo. |
+| `bill-a-new-customer` | Approves or adds a customer, drafts and issues their first invoice, and invites them to QuickPay. |
+| `chase-an-overdue-customer` | What a customer owes and how they pay, a reminder to send, payment details, and a QuickPay invite. |
 
-Both only read.
+The last three make changes and need **Read and write** access. Every skill checks with you before it changes anything or emails a customer.
+
+### Claude.ai and the Claude apps
+
+Download the skill zips from the [latest release](https://github.com/streamlined/ai-plugins/releases/latest) and upload each one in **Settings > Capabilities > Skills**. Connect Streamlined as a custom connector first.
 
 ## Help
 

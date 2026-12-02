@@ -1,0 +1,12 @@
+#!/bin/sh
+# Zips each skill for upload to Claude.ai (Settings > Capabilities > Skills).
+# Each zip holds the skill's folder, with SKILL.md inside it.
+set -eu
+cd "$(dirname "$0")/.."
+out=dist
+rm -rf "$out" && mkdir -p "$out"
+for dir in plugins/streamlined/skills/*/; do
+  name=$(basename "$dir")
+  (cd plugins/streamlined/skills && zip -qr "../../../$out/$name.zip" "$name")
+  echo "$out/$name.zip"
+done
