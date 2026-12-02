@@ -1,0 +1,12 @@
+{
+  "name": "streamlined",
+  "version": "0.1.0",
+  "description": "Connect Claude Code to Streamlined and ask about your customers, invoices, and payments.",
+  "author": {
+    "name": "Streamlined Payments",
+    "email": "developers@streamlinedpayments.com"
+  },
+  "homepage": "https://help.streamlinedpayments.com/en/articles/18695850",
+  "repository": "https://github.com/streamlined/ai-plugins",
+  "license": "MIT"
+}

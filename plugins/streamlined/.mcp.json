@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "streamlined": {
+      "type": "http",
+      "url": "https://mcp.streamlinedpayments.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "streamlined",
+  "owner": {
+    "name": "Streamlined Payments",
+    "email": "developers@streamlinedpayments.com"
+  },
+  "metadata": {
+    "description": "Streamlined's plugin and skills for AI assistants."
+  },
+  "plugins": [
+    {
+      "name": "streamlined",
+      "source": "./plugins/streamlined",
+      "description": "Connect Claude Code to Streamlined and ask about your customers, invoices, and payments."
+    }
+  ]
+}
